@@ -1,2 +1,0 @@
-# Copyminute_web
-Pagina
